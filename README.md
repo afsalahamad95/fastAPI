@@ -1,0 +1,1 @@
+Use `pylint --generate-rcfile > .pylintrc` for generating the `.pylintrc` file. You can configure your linter settings with this.
