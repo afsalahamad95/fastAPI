@@ -20,10 +20,11 @@ class Person(BaseModel):
         return f"I am {self.name}. I was born on {self.dob}. Is my age {age} years?"
 
 
-def main():
+def main() -> str:
     """This is a docstring. This will be used for the documentation of the method."""
     person = Person("Afsal", date.today(), "afsal@gmail.com")
     print(person.print_details(20))
+    return person.print_details(20)
 
 if __name__ == "__main__":
     main()
