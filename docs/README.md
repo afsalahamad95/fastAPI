@@ -1,0 +1,1 @@
+This directory will serve as the home to openapi specs. Will come back to this in a while.
